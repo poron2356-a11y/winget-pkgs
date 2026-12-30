@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: ja-JP
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "Print Screenで撮って、矢印を引いたらEnterでコピー。録画は待ち時間だけ切って、必要な場面にテロップを入れられます。"
+Description: |-
+  「どこを押せばいい？」と聞かれたら、Print Screenを押して範囲を選びます。押してほしいボタンに矢印を引いたら、Enterでコピー。あとはチャットに貼るだけです。
+
+  SnapBoltは、スクショと画面録画をその場で編集できる、Windows用の軽いソフトです。
+
+  録画の途中で、待ち時間だけをカット
+  Ctrl + Shift + Rで画面を録画し、止めるとすぐに編集画面が開きます。「区間カット」を選び、ファイルの保存を待っていたところをドラッグ。「この区間をカット」を押すと、待ち時間だけが消えます。
+
+  必要な場面だけにテロップを入れる
+  「字幕・テロップ」を選び、文字を表示したい区間をドラッグします。「保存をクリック」と入力して「この場所に字幕を書き込む」を押せば、その場面だけに文字が出ます。動画はMP4かGIFで保存できます。音声は入りません。
+
+  無料で使える範囲
+  編集していないスクショの保存・コピーと、5秒までの録画はポイント不要です。初回のPro無料体験は通常7日間です。
+
+  体験後は12時間ごとに1ポイント回復し、最大6ポイントまで貯まります。
+  ・赤枠や矢印を入れた画像の保存・コピーは1ポイント
+  ・自動モザイク、文字認識（OCR）、背景フレーム、画像スタンプは各3ポイント
+  ・スクロール撮影、5秒を超える録画は各5ポイント
+
+  録画時間はカットする前の長さで判定します。
+
+  買い切りのProではポイントを使いません。SnapBoltで保存した編集済み画像を、後から開いて直すこともできます。
+Tags:
+- ocr
+- qrコード
+- キャプチャ
+- カラーピッカー
+- スクリーンショット
+- スポイト
+- 画面録画
+ReleaseNotes: |-
+  PCに負荷がかかると、録画が実際より短く再生されることがありました。編集画面と、保存したGIF・MP4でこの問題を修正しました。操作手順など、画面の変化が少ない録画は、GIFで保存したときの容量を抑えました。
+
+  長い一覧をスクロール撮影したときに、つなぎ目で同じ行が重なる問題を修正しました。
+
+  編集中にもう一度SnapBoltを開くと、作業中の画面に戻ります。古い版を起動すると編集中の画面が閉じることがあるため、版を切り替える前に保存してSnapBoltを終了してください。
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0

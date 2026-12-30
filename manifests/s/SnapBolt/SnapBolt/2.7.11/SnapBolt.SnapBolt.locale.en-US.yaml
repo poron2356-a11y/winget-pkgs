@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: en-US
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/en
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "Press Print Screen, draw an arrow and press Enter to copy. Trim pauses from screen recordings and add captions."
+Description: |-
+  Need to show someone where to click? Press Print Screen, select an area and draw a box around the button. Press Enter to copy the screenshot, then paste it into your chat.
+
+  SnapBolt is a lightweight Windows app for capturing and editing screenshots and screen recordings.
+
+  Cut out the wait
+  Press Ctrl + Shift + R to record your screen. The editor opens when you stop. Choose Cut Range, drag across the time you spent waiting for the file to save, then click Cut Selected Range.
+
+  To show “Click Save” only when you press the button, choose Subtitles, select the time range, type your caption and click Apply Subtitle Here. Save the recording as an MP4 or a GIF. Screen recordings do not include audio.
+
+  What’s free
+  Saving or copying an unedited screenshot and recording up to 5 seconds of video cost no points. The standard Pro trial lasts 7 days.
+
+  After the trial, you get 1 point every 12 hours, up to 6 points.
+  • 1 point to save or copy a screenshot with arrows or boxes
+  • 3 points each for automatic redaction, text recognition (OCR), a background frame or an image stamp
+  • 5 points for a scrolling screenshot or a recording longer than 5 seconds
+
+  For recordings, the point cost depends on the length before any cuts.
+
+  Pro is a one-time purchase. It removes the point limits and lets you reopen and edit marked-up images saved by SnapBolt.
+Moniker: snapbolt
+Tags:
+- capture
+- color-picker
+- gif-recorder
+- ocr
+- qrcode
+- screen-capture
+- screen-recorder
+- screenshot
+- snipping
+- utility
+ReleaseNotes: |-
+  Recordings could play too fast when your PC was busy. This is fixed in the editor and in saved GIFs and MP4s. GIFs are now smaller for clips where only the pointer moves or a button changes.
+
+  Fixed an issue where rows could appear twice in a scrolling screenshot of a long list.
+
+  Opening SnapBolt again while editing brings your work back into view. Older versions can still close the editor, so save your work and quit SnapBolt before switching versions.
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

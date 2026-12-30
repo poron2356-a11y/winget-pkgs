@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: pt-BR
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/pt
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "Marque capturas de tela com setas, corte as pausas das gravações e adicione legendas."
+Description: |-
+  Alguém perguntou onde clicar? Pressione Print Screen, selecione a área e desenhe um retângulo vermelho em volta do botão. Pressione Enter para copiar a imagem e cole no chat.
+
+  O SnapBolt é um programa leve para Windows. Você pode editar a imagem logo após a captura ou o vídeo assim que parar de gravar.
+
+  Corte o tempo de espera
+  Pressione Ctrl + Shift + R para gravar a tela. Você pode continuar gravando enquanto o arquivo é salvo. Quando terminar, escolha “Cortar trecho”, arraste o cursor sobre a pausa na linha do tempo e clique em “Cortar seleção”.
+
+  Para indicar quando clicar em “Salvar”, escolha a ferramenta de legendas. Marque o trecho em que o texto deve aparecer, digite a frase e aplique as alterações. Salve o resultado em MP4 ou GIF. A gravação de tela não inclui áudio.
+
+  O que dá para fazer de graça?
+  Você não gasta pontos para salvar ou copiar uma captura sem edição nem para gravar a tela por até 5 segundos. O período de teste gratuito do Pro para novos usuários normalmente é de 7 dias.
+
+  Depois do teste, você recupera 1 ponto a cada 12 horas, até o limite de 6 pontos.
+  • 1 ponto para salvar ou copiar uma captura com setas ou retângulos
+  • 3 pontos por uso de cada recurso de pixelização automática, reconhecimento de texto (OCR), moldura de fundo ou carimbo de imagem
+  • 5 pontos para uma captura com rolagem ou uma gravação de mais de 5 segundos
+
+  O custo em pontos depende da duração da gravação antes dos cortes.
+
+  Você só paga uma vez pelo Pro. Ele elimina o limite de pontos e permite reabrir e editar as imagens com anotações salvas pelo SnapBolt.
+Tags:
+- captura-de-tela
+- gravação-de-tela
+- legendas
+ReleaseNotes: |-
+  Quando o PC estava sobrecarregado, as gravações podiam rodar rápido demais. Corrigimos esse problema no editor e nos arquivos GIF e MP4 salvos. Quando só o ponteiro se move ou um botão muda de estado, os GIFs ficam menores.
+
+  Corrigimos um problema que podia repetir linhas ao juntar imagens de uma lista longa em uma captura com rolagem.
+
+  Se você abrir o SnapBolt de novo durante uma edição, voltará à janela em que estava trabalhando. Versões antigas ainda podem fechar essa janela. Salve seu trabalho e saia do SnapBolt antes de trocar de versão.
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0

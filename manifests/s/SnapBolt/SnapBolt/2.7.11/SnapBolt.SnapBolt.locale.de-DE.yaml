@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: de-DE
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/de
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "Screenshots mit Pfeilen markieren, Wartezeiten aus Bildschirmaufnahmen schneiden und Untertitel hinzufügen."
+Description: |-
+  Welche Schaltfläche ist gemeint? Drücken Sie die Druck-Taste (Print Screen), wählen Sie den Bereich aus und zeichnen Sie einen roten Rahmen um die Schaltfläche. Kopieren Sie das Bild mit der Eingabetaste und fügen Sie es in den Chat ein.
+
+  SnapBolt ist ein schlankes Windows-Programm, mit dem Sie Screenshots und Bildschirmvideos direkt nach der Aufnahme bearbeiten können.
+
+  Wartezeiten herausschneiden
+  Starten Sie die Bildschirmaufnahme mit Strg + Umschalt + R. Lassen Sie sie weiterlaufen, bis die Datei gespeichert ist. Wählen Sie nach der Aufnahme „Bereich schneiden“. Markieren Sie die Wartezeit auf der Zeitleiste und klicken Sie auf „Auswahl ausschneiden“.
+
+  Mit dem Untertitelwerkzeug können Sie kurz einblenden, wann man auf „Speichern“ klicken soll. Markieren Sie den Abschnitt, geben Sie den Text ein und bestätigen Sie ihn. Speichern Sie das Ergebnis als MP4 oder GIF. SnapBolt zeichnet keinen Ton auf.
+
+  Was ist kostenlos?
+  Für das Speichern oder Kopieren unbearbeiteter Screenshots und für Aufnahmen bis zu 5 Sekunden brauchen Sie keine Punkte. Die kostenlose Pro-Testphase dauert regulär 7 Tage.
+
+  Danach erhalten Sie alle 12 Stunden 1 Punkt, bis Sie 6 Punkte haben.
+  • 1 Punkt zum Speichern oder Kopieren eines Screenshots mit Pfeilen oder Rahmen
+  • Je 3 Punkte für automatisches Verpixeln, Texterkennung (OCR), Hintergrundrahmen oder Bildstempel
+  • Je 5 Punkte für einen Scroll-Screenshot oder eine Aufnahme von mehr als 5 Sekunden
+
+  Für den Punkteverbrauch zählt die Dauer der Aufnahme vor dem Schnitt.
+
+  Mit einem einmaligen Kauf von Pro entfällt das Punktelimit. Sie können auch bereits bearbeitete Bilder, die Sie mit SnapBolt gespeichert haben, erneut öffnen und ändern.
+Tags:
+- bildschirmaufnahme
+- bildschirmfoto
+- texterkennung
+- untertitel
+ReleaseNotes: |-
+  Bei hoher PC-Auslastung liefen Aufnahmen manchmal zu schnell. Das ist im Editor und in gespeicherten GIF- und MP4-Dateien behoben. Wenn sich nur der Mauszeiger bewegt oder eine Schaltfläche ändert, fallen GIF-Dateien jetzt kleiner aus.
+
+  Bei Scrollaufnahmen langer Listen konnten einzelne Zeilen an den Übergängen doppelt erscheinen. Dieser Fehler wurde behoben.
+
+  Wenn Sie SnapBolt während der Bearbeitung erneut öffnen, kehren Sie zum Editor zurück. Ältere Versionen können das Fenster weiterhin schließen. Speichern Sie daher Ihre Arbeit und beenden Sie SnapBolt vor einem Versionswechsel.
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0

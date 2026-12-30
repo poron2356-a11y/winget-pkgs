@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: zh-TW
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/zh-tw
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "在截圖上畫箭頭，按 Enter 複製。螢幕錄影結束後，直接剪掉等待的片段、加上字幕。"
+Description: |-
+  有人問「該按哪裡？」時，按下 Print Screen，選取範圍，用紅框圈出按鈕。按 Enter 複製截圖，就能直接貼到聊天室。
+
+  SnapBolt 是一款輕巧的 Windows 截圖與螢幕錄影工具，截圖或錄影後就能直接編輯。
+
+  剪掉錄影中間的等待時間
+  按 Ctrl + Shift + R 開始錄製螢幕。等檔案儲存時，不必暫停錄影。錄完後選擇「區間剪輯」，在時間軸上拖曳選取等待的片段，按一下「刪除所選區間」即可。
+
+  想提醒對方按一下「儲存」嗎？用字幕工具在時間軸上選取要顯示提示的時段，輸入文字後套用即可。完成後可儲存為 MP4 或 GIF。錄影時不會錄製聲音。
+
+  免費版可以做什麼？
+  儲存或複製未編輯的截圖，以及錄製 5 秒以內的影片，都不扣點。新使用者的 Pro 免費試用期通常為 7 天。
+
+  試用結束後，每 12 小時恢復 1 點，最多累積 6 點。
+  ・儲存或複製加上箭頭或方框的截圖需 1 點
+  ・自動馬賽克、文字辨識（OCR）、背景外框、圖片圖章各需 3 點
+  ・捲動截圖或超過 5 秒的螢幕錄影各需 5 點
+
+  錄影時間以剪輯前的長度為準。
+
+  Pro 採一次買斷制，不受點數限制，還能重新開啟用 SnapBolt 儲存的標註圖片繼續編輯。
+Tags:
+- 截圖
+- 螢幕錄影
+- 螢幕擷取
+- 字幕
+- 文字辨識
+- 捲動截圖
+ReleaseNotes: |-
+  電腦忙碌時，錄影的播放速度有時會過快。我們已在編輯畫面和儲存的 GIF、MP4 中修正這個問題。若畫面中只有游標移動或按鈕狀態改變，儲存的 GIF 檔案也會更小。
+
+  修正了捲動擷取長清單時，接縫處有時會重複顯示同一列的問題。
+
+  編輯時再次開啟 SnapBolt，會回到原本的編輯畫面。舊版仍可能關閉編輯視窗，切換版本前請先儲存並結束 SnapBolt。
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0

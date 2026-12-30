@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: ko-KR
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/ko
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "스크린샷에 화살표를 그려 복사하고, 화면 녹화를 마치면 바로 원하는 부분을 잘라 내거나 자막을 넣을 수 있습니다."
+Description: |-
+  “어디를 눌러야 하나요?”라는 질문을 받으면 Print Screen 키를 누르고 캡처할 영역을 선택하세요. 버튼에 빨간 테두리를 그리고 Enter 키로 복사해 채팅창에 붙여 넣으면 됩니다.
+
+  SnapBolt는 캡처한 이미지와 녹화한 영상을 바로 편집할 수 있는 가벼운 Windows용 프로그램입니다.
+
+  녹화한 영상에서 기다리는 부분만 잘라 내기
+  Ctrl + Shift + R을 눌러 화면을 녹화하세요. 파일이 저장되는 동안에도 녹화를 계속해도 됩니다. 녹화를 마친 뒤 ‘구간 자르기’를 선택하고 타임라인에서 기다리는 부분만 드래그한 다음 ‘선택 구간 삭제’를 누르세요.
+
+  ‘저장’ 버튼을 누르는 순간에만 안내 문구를 넣으려면 자막 도구를 선택하세요. 자막을 보여 줄 구간을 지정하고 글자를 입력한 뒤 적용하세요. 완성한 영상은 MP4나 GIF로 저장할 수 있습니다. 소리는 녹음되지 않습니다.
+
+  무료로 사용할 수 있는 기능
+  편집하지 않은 스크린샷을 저장하거나 복사할 때, 또는 화면을 5초 이내로 녹화할 때는 포인트가 들지 않습니다. 신규 사용자의 기본 Pro 무료 체험 기간은 7일입니다.
+
+  체험이 끝나면 12시간마다 1포인트씩 최대 6포인트까지 충전됩니다.
+  • 화살표나 사각형을 추가한 스크린샷 저장 또는 복사에 1포인트
+  • 자동 모자이크, 문자 인식(OCR), 배경 프레임, 이미지 스탬프에 각각 3포인트
+  • 스크롤 캡처나 5초를 초과하는 화면 녹화에 각각 5포인트
+
+  녹화 시간은 편집 전 길이를 기준으로 계산합니다.
+
+  Pro는 한 번 구매하면 포인트 제한 없이 사용할 수 있습니다. SnapBolt로 편집해 저장한 이미지도 다시 열어 수정할 수 있습니다.
+Tags:
+- 스크린샷
+- 화면-캡처
+- 화면-녹화
+- 자막
+- 문자-인식
+ReleaseNotes: |-
+  PC에 부하가 걸리면 녹화 영상이 실제보다 빠르게 재생되던 문제를 수정했습니다. 편집 화면과 저장한 GIF 및 MP4에 모두 적용됩니다. 마우스 포인터만 움직이거나 버튼 상태만 바뀌는 영상은 GIF로 저장할 때 파일 크기도 줄어듭니다.
+
+  긴 목록을 스크롤 캡처할 때 연결 부분에 같은 행이 두 번 나타나던 문제를 수정했습니다.
+
+  편집 중에 SnapBolt를 다시 열면 작업하던 화면으로 돌아갑니다. 이전 버전을 실행하면 편집 창이 닫힐 수 있으니 버전을 바꾸기 전에 작업을 저장하고 SnapBolt를 종료하세요.
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0

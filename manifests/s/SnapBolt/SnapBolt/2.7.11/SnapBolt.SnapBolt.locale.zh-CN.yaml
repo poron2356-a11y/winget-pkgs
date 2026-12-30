@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: zh-CN
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/zh-cn
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "在截图上画箭头，按 Enter 复制。录屏结束后，直接剪掉等待的片段、加上字幕。"
+Description: |-
+  有人问“该点哪里？”时，按下 Print Screen，选中要截图的区域，用红框标出按钮。按 Enter 复制截图，就能直接粘贴到聊天窗口。
+
+  SnapBolt 是一款轻巧的 Windows 截图和录屏工具，截图或录屏后就能直接编辑。
+
+  剪掉录屏中间的等待时间
+  按 Ctrl + Shift + R 开始录屏。等待文件保存时，不用暂停录制。录完后选择“区间裁剪”，在时间轴上拖动选中等待的片段，再点击“删除所选区间”。
+
+  想提醒对方点击“保存”？用字幕工具在时间轴上选中需要显示提示的时间段，输入文字并应用即可。编辑后可以保存为 MP4 或 GIF。录屏时不录制声音。
+
+  免费版能做什么？
+  保存或复制未经编辑的截图，以及录制不超过 5 秒的视频，都不消耗点数。新用户通常可以免费试用 Pro 7 天。
+
+  试用结束后，每 12 小时恢复 1 点，最多累积 6 点。
+  ・保存或复制加了箭头或方框的截图需要 1 点
+  ・自动打码、文字识别（OCR）、背景边框、图片印章各需要 3 点
+  ・滚动截图或超过 5 秒的录屏各需要 5 点
+
+  录屏时长按剪辑前的长度计算。
+
+  Pro 一次购买即可长期使用，没有点数限制，还能重新打开用 SnapBolt 保存的标注图片继续编辑。
+Tags:
+- 截图
+- 录屏
+- 屏幕录制
+- 字幕
+- 文字识别
+- 滚动截图
+ReleaseNotes: |-
+  电脑繁忙时，录屏的播放速度有时会过快。我们已在编辑界面和保存的 GIF、MP4 中修复这个问题。如果画面中只有鼠标指针移动或按钮状态发生变化，保存的 GIF 文件也会更小。
+
+  修复了对长列表进行滚动截图时，拼接处有时会重复显示同一行的问题。
+
+  编辑时再次打开 SnapBolt，会回到原来的编辑界面。旧版仍可能关闭编辑窗口，切换版本前请先保存并退出 SnapBolt。
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0

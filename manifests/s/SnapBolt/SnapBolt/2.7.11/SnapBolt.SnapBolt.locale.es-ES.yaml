@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: SnapBolt.SnapBolt
+PackageVersion: 2.7.11
+PackageLocale: es-ES
+Publisher: SnapBolt
+PublisherUrl: https://snapbolt.dev
+PublisherSupportUrl: https://github.com/poron2356-a11y/SnapBolt/issues
+PrivacyUrl: https://snapbolt.dev/privacy
+PackageName: SnapBolt
+PackageUrl: https://snapbolt.dev/es
+License: Proprietary
+Copyright: Copyright (c) 2026 SnapBolt
+ShortDescription: "Añade flechas a las capturas de pantalla, corta las pausas de las grabaciones y pon subtítulos."
+Description: |-
+  ¿Te preguntan dónde hacer clic? Pulsa Impr Pant (Print Screen), selecciona un área y marca el botón con un recuadro rojo. Pulsa Intro para copiar la captura y pégala en el chat.
+
+  SnapBolt es una aplicación ligera para Windows que te permite editar las capturas y las grabaciones de pantalla en cuanto las haces.
+
+  Quita las esperas de tus grabaciones
+  Pulsa Ctrl + Mayús + R para grabar la pantalla. Puedes seguir grabando mientras se guarda el archivo. Al terminar, elige «Cortar tramo», arrastra el cursor sobre la pausa en la línea de tiempo y pulsa «Eliminar tramo».
+
+  Para indicar cuándo hacer clic en «Guardar», elige la herramienta de subtítulos. Selecciona el intervalo, escribe el texto y aplica los cambios. Puedes guardar el resultado en MP4 o GIF. La pantalla se graba sin sonido.
+
+  ¿Qué puedes hacer gratis?
+  No gastas puntos al guardar o copiar una captura sin editar ni al grabar hasta 5 segundos de vídeo. Si es la primera vez que usas SnapBolt, el periodo de prueba gratuito de Pro es de 7 días, salvo promociones.
+
+  Al terminar la prueba recuperas 1 punto cada 12 horas, hasta un máximo de 6.
+  • 1 punto por guardar o copiar una captura con flechas o recuadros
+  • 3 puntos por cada uso del pixelado automático, el reconocimiento de texto (OCR), el marco de fondo o el sello de imagen
+  • 5 puntos por una captura con desplazamiento o una grabación de más de 5 segundos
+
+  El coste en puntos depende de la duración de la grabación antes de recortarla.
+
+  Con un solo pago, Pro elimina el límite de puntos y te permite volver a editar imágenes con anotaciones guardadas en SnapBolt.
+Tags:
+- captura-de-pantalla
+- grabador-de-pantalla
+- subtítulos
+ReleaseNotes: |-
+  Cuando el PC estaba muy ocupado, las grabaciones podían reproducirse demasiado rápido. Lo hemos corregido tanto en el editor como en los archivos GIF y MP4 guardados. Si solo se mueve el puntero o cambia un botón, los GIF ocupan menos espacio.
+
+  Al capturar una lista larga con desplazamiento, a veces se repetían filas al unir las imágenes. Hemos corregido este problema.
+
+  Si vuelves a abrir SnapBolt mientras editas, regresarás al editor. Las versiones anteriores aún pueden cerrar esa ventana. Guarda tu trabajo y cierra SnapBolt antes de cambiar de versión.
+ReleaseNotesUrl: https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11
+ManifestType: locale
+ManifestVersion: 1.28.0
